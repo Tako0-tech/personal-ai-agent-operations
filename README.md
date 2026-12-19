@@ -75,12 +75,21 @@ over months of daily use.
 
 公開するのは「仕組みの設計」と「判断の基準」だけです。
 
+## Documents
+
+- [Scheduled Task Template](templates/scheduled-task-template.md) —
+  定期タスクの4点テンプレートと汎用例
+- [Update Governance](docs/update-governance.md) —
+  提案は自動、採用は人間。改善を統制する仕組み
+- [Failure → Rule Log](docs/failure-to-rule-log.md) —
+  失敗をルールに変える記録
+
 ## Roadmap
 
-- [ ] 各システムの詳細ドキュメント（`docs/`）
-- [ ] 定期タスク・テンプレートの汎用版
+- [x] 各システムの詳細ドキュメント（`docs/`、順次追加中）
+- [x] 定期タスク・テンプレートの汎用版
 - [ ] 検証スキルの手順書（個人情報を除いた版）
-- [ ] 失敗→ルールの記録を時系列で追加
+- [x] 失敗→ルールの記録を時系列で追加
 
 ## Status
 
